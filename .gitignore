@@ -1,3 +1,10 @@
 .DS_Store
 starter/
 *.zip
+
+# Never commit secrets (security sweep)
+.env
+.env.local
+.env.*
+*.pem
+*.key
